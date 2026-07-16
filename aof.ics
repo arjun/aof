@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//Fastmail/2020.5/EN
+X-APPLE-CALENDAR-COLOR:#B71C1C
+X-WR-CALNAME:Agents on FHIR
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:STANDARD
+DTSTART:19700101T000000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700101T000000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION:https://zoom.us/j/95263570269?pwd=56KsKDXKrEpfrZJzRvvIcRF8MSCik
+ j.1\n\nZulip Discussion Channel: https://bit.ly/agentsonfhir-chat\nDemo/To
+ pic Signup Sheet: https://bit.ly/agentsonfhir-signup\n\n1st & 3rd & 5th Th
+ ursdays:\n3:00 PM EST / 21:00 CET / 20:00 UTC / 06:00 Day+1 AEST (Brisbane
+ ) / 07:00 Day+1 AEDT (Sydney)\n\n(event: 3rd Thursday)
+DTEND;TZID=America/New_York:20260319T160000
+DTSTAMP:20260507T144338Z
+DTSTART;TZID=America/New_York:20260319T150000
+LOCATION:Zoom
+RRULE:FREQ=MONTHLY;BYDAY=3TH
+SEQUENCE:2
+SUMMARY:Agents on FHIR Weekly Meeting
+TRANSP:OPAQUE
+UID:33b7ad14-3585-46c0-9a6e-5aa57733e1a4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://zoom.us/j/95263570269?pwd=56KsKDXKrEpfrZJzRvvIcRF8MSCik
+ j.1\n\nZulip Discussion Channel: https://bit.ly/agentsonfhir-chat\nDemo/To
+ pic Signup Sheet: https://bit.ly/agentsonfhir-signup\n\n1st & 3rd & 5th Th
+ ursdays:\n3:00 PM EST / 21:00 CET / 20:00 UTC / 06:00 Day+1 AEST (Brisbane
+ ) / 07:00 Day+1 AEDT (Sydney)\n\n(event: 3rd Thursday)
+DTEND;TZID=America/New_York:20260521T160000
+DTSTAMP:20260507T144338Z
+DTSTART;TZID=America/New_York:20260521T150000
+LOCATION:Zoom
+RECURRENCE-ID;TZID=America/New_York:20260521T150000
+SEQUENCE:2
+SUMMARY:CANCELLED: Agents on FHIR Weekly Meeting
+TRANSP:OPAQUE
+UID:33b7ad14-3585-46c0-9a6e-5aa57733e1a4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://zoom.us/j/95263570269?pwd=56KsKDXKrEpfrZJzRvvIcRF8MSCik
+ j.1\n\nor https://bit.ly/agentsonfhir-zoom\n\nZulip Discussion Channel: ht
+ tps://bit.ly/agentsonfhir-chat\nDemo/Topic Signup Sheet: https://bit.ly/ag
+ entsonfhir-signup\n\n2nd & 4th Thursdays:\n9:00 AM EST / 15:00 CET / 14:00
+  UTC / 00:00 Day+1AEST (Brisbane) / 01:00 Day+1 AEDT (Sydney)\n\n(event: 4
+ th Thursday)
+DTEND;TZID=America/New_York:20260326T100000
+DTSTAMP:20260305T162748Z
+DTSTART;TZID=America/New_York:20260326T090000
+LOCATION:Zoom
+RRULE:FREQ=MONTHLY;BYDAY=4TH
+SEQUENCE:1
+SUMMARY:Agents on FHIR Weekly Meeting
+TRANSP:OPAQUE
+UID:37e08c6f-f99c-4cc9-b0f3-3b3c17c55a3a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://zoom.us/j/95263570269?pwd=56KsKDXKrEpfrZJzRvvIcRF8MSCik
+ j.1\n\nZulip Discussion Channel: https://bit.ly/agentsonfhir-chat\nDemo/To
+ pic Signup Sheet: https://bit.ly/agentsonfhir-signup\n\n1st & 3rd & 5th Th
+ ursdays:\n3:00 PM EST / 21:00 CET / 20:00 UTC / 06:00 Day+1 AEST (Brisbane
+ ) / 07:00 Day+1 AEDT (Sydney)\n\n(event: 1st Thursday)
+DTEND;TZID=America/New_York:20260305T160000
+DTSTAMP:20260305T162637Z
+DTSTART;TZID=America/New_York:20260305T150000
+LOCATION:Zoom
+RRULE:FREQ=MONTHLY;BYDAY=1TH
+SEQUENCE:6
+SUMMARY:Agents on FHIR Weekly Meeting
+TRANSP:OPAQUE
+UID:8532223c-88b6-4cc2-acb6-203456900f8d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://zoom.us/j/95263570269?pwd=56KsKDXKrEpfrZJzRvvIcRF8MSCik
+ j.1\n\nZulip Discussion Channel: https://bit.ly/agentsonfhir-chat\nDemo/To
+ pic Signup Sheet: https://bit.ly/agentsonfhir-signup\n\n2nd & 4th Thursday
+ s:\n9:00 AM EST / 15:00 CET / 14:00 UTC / 00:00 Day+1AEST (Brisbane) / 01:
+ 00 Day+1 AEDT (Sydney)\n\n(event: 2nd Thursday)
+DTEND;TZID=America/New_York:20260312T100000
+DTSTAMP:20260610T203712Z
+DTSTART;TZID=America/New_York:20260312T090000
+LOCATION:Zoom
+RRULE:FREQ=MONTHLY;BYDAY=2TH
+SEQUENCE:2
+SUMMARY:Agents on FHIR Weekly Meeting
+TRANSP:OPAQUE
+UID:d53ab529-8472-4077-bc92-81461bc42867
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://zoom.us/j/95263570269?pwd=56KsKDXKrEpfrZJzRvvIcRF8MSCik
+ j.1\n\nZulip Discussion Channel: https://bit.ly/agentsonfhir-chat\nDemo/To
+ pic Signup Sheet: https://bit.ly/agentsonfhir-signup\n\n2nd & 4th Thursday
+ s:\n9:00 AM EST / 15:00 CET / 14:00 UTC / 00:00 Day+1AEST (Brisbane) / 01:
+ 00 Day+1 AEDT (Sydney)\n\n(event: 2nd Thursday)
+DTEND;TZID=America/New_York:20260611T090000
+DTSTAMP:20260610T203712Z
+DTSTART;TZID=America/New_York:20260611T080000
+LOCATION:Zoom
+RECURRENCE-ID;TZID=America/New_York:20260611T090000
+SEQUENCE:2
+SUMMARY:Agents on FHIR Weekly Meeting
+TRANSP:OPAQUE
+UID:d53ab529-8472-4077-bc92-81461bc42867
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://zoom.us/j/95263570269?pwd=56KsKDXKrEpfrZJzRvvIcRF8MSCik
+ j.1\n\nZulip Discussion Channel: https://bit.ly/agentsonfhir-chat\nDemo/To
+ pic Signup Sheet: https://bit.ly/agentsonfhir-signup\n\n1st & 3rd & 5th Th
+ ursdays:\n3:00 PM EST / 21:00 CET / 20:00 UTC / 06:00 Day+1 AEST (Brisbane
+ ) / 07:00 Day+1 AEDT (Sydney)\n\n(event: 5th Thursday)
+DTEND;TZID=America/New_York:20260430T160000
+DTSTAMP:20260305T162714Z
+DTSTART;TZID=America/New_York:20260430T150000
+LOCATION:Zoom
+RRULE:FREQ=MONTHLY;BYDAY=5TH
+SEQUENCE:2
+SUMMARY:Agents on FHIR Weekly Meeting
+TRANSP:OPAQUE
+UID:f9434238-b8eb-4751-b325-890bb9a77a40
+END:VEVENT
+END:VCALENDAR
